@@ -1,7 +1,5 @@
 [tools]
 apm = "latest"
-"aqua:anomalyco/opencode" = "latest"
-"aqua:pkgxdev/pkgx" = { version = "latest", os = ["linux"] }
 bat = "latest"
 bottom = "latest"
 codex = "latest"
@@ -31,6 +29,8 @@ node = { version = "latest", os = ["linux"] }
 "npm:prettier" = { version = "latest", os = ["linux"] }
 "npm:vscode-langservers-extracted" = { version = "latest", os = ["linux"] }
 "npm:yaml-language-server" = { version = "latest", os = ["linux"] }
+opencode = "latest"
+pkgx = { version = "latest", os = ["linux"] }
 pnpm = { version = "latest", os = ["linux"] }
 ripgrep = "latest"
 starship = "latest"
